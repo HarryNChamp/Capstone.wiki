@@ -1,1 +1,1 @@
-**Problem statement:** Physical vulnerabilities are among some of the hardest to catch.
+**Problem statement:** Acoustic side channel attacks exploit sound from people or devices in hopes of being able to utilize them to gain access to sensitive information. One subject that could very likely be able to utilize this sort of attack is AI and Machine Learning. We've seen these algorithms progress at an immense speed, and there is no telling when and if they'll stop improving. 
