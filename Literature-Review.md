@@ -18,6 +18,9 @@ The evolution from Zhuang et al. (2005) to Taheritajar & Rahaeimehr (2024) refle
 
 **Technological advancements:** Keyboards have become more stylized and have different switches that emit different types of sound, this could affect how the AI perceives the sound
 
+## Conclusion:
+While Zhuang et al. (2005) laid the groundwork for Acoustic Side Channel Attacks and Taheritajar & Rahaeimehr (2024) advanced real-world applicability, critical gaps persist. These include unaccounted for user behavior, and mitigation strategies. Future research must address these challenges, mirroring calls in other fields (like digital forensics) for updated tools and standards to attempt to counter changing threats.
+
 ## References
 
 Zhuang, L., Zhou, F., & Tygar, J. D. (2005). Keyboard Acoustic Emanations Revisited. Proceedings of the 12th ACM Conference on Computer and Communications Security.
