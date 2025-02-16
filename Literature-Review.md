@@ -1,3 +1,4 @@
+# Introduction
 Acoustic Side Channel Attacks are attacks that exploit sounds emitted from devices in order to potential eavesdrop on sensitive information, such as keystrokes, posing major security risks. This review will focus on the two major sources that fuel this research: Zhuang, Zhou, & Tygar (2005) and Taheritajar & Rahaeimehr (2024), contextualizing their contributions and their limitations within the broader ASCA landscape.
 
 ## Keyboard Acoustic Emanations
