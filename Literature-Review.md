@@ -9,4 +9,19 @@ This study did have limitations though, as it only focused on certain keyboard m
 ## Modern Day Typing Pattern Analysis
 Taheritajar & Rahaeimehr (2024) expanded Acoustic Side Channel attack research by using today's tools and modern day machine learning to further expand on the subject and hopefully break new ground. Their work included background noise as well as as different typing rhythms and even inter-key latency. This addresses the earlier study's hardware limitations. However, there are still some some gripes you could make with the research as as it did not anticipate someone intentionally changing their typing pattern. 
 
+## Advancements in Research:
+The evolution from Zhuang et al. (2005) to Taheritajar & Rahaeimehr (2024) reflects certain trends in the research of Acoustic Side Channel Attacks:
+
+**Method Changes:** Signal processing has made way for AI to be the primary driver of this research
+
+**Expanded Scope:** Instead of isolated subjects, modern research has shifted towards a more uncontrolled environment.
+
+**Technological advancements:** Keyboards have become more stylized and have different switches that emit different types of sound, this could affect how the AI perceives the sound
+
+**References**
+
+Zhuang, L., Zhou, F., & Tygar, J. D. (2005). Keyboard Acoustic Emanations Revisited. Proceedings of the 12th ACM Conference on Computer and Communications Security.
+
+Taheritajar, A., & Rahaeimehr, R. (2024). Acoustic Side Channel Attack on Keyboards Based on Typing Patterns. [Journal Name].
+
 
