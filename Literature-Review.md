@@ -9,7 +9,7 @@ This study did have limitations though, as it only focused on certain keyboard m
 ## Modern Day Typing Pattern Analysis
 Taheritajar & Rahaeimehr (2024) expanded Acoustic Side Channel attack research by using today's tools and modern day machine learning to further expand on the subject and hopefully break new ground. Their work included background noise as well as as different typing rhythms and even inter-key latency. This addresses the earlier study's hardware limitations. However, there are still some some gripes you could make with the research as as it did not anticipate someone intentionally changing their typing pattern. 
 
-## Advancements in Research:
+## Advancements in Research: Expanding the Scope of Acoustic Threats
 The evolution from Zhuang et al. (2005) to Taheritajar & Rahaeimehr (2024) reflects certain trends in the research of Acoustic Side Channel Attacks:
 
 **Method Changes:** Signal processing has made way for AI to be the primary driver of this research
@@ -18,6 +18,7 @@ The evolution from Zhuang et al. (2005) to Taheritajar & Rahaeimehr (2024) refle
 
 **Technological advancements:** Keyboards have become more stylized and have different switches that emit different types of sound, this could affect how the AI perceives the sound
 
+Sound based attacks have also been explored in the Brad Smith's 2010 DEF CON 18 talk. In this talk, Smith showcases how audio signals can be manipulated to induce different psychological effects on a recipient. This aligns with the subject of ASCAs by demonstrating how sound can be exploited in unexpected ways in order to impact security.
 ## Conclusion:
 While Zhuang et al. (2005) laid the groundwork for Acoustic Side Channel Attacks and Taheritajar & Rahaeimehr (2024) advanced real-world applicability, critical gaps persist. These include unaccounted for user behavior, and mitigation strategies. Future research must address these challenges, mirroring calls in other fields (like digital forensics) for updated tools and standards to attempt to counter changing threats.
 
