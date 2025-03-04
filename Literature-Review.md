@@ -32,4 +32,6 @@ Taheritajar, A., & Rahaeimehr, R. (2024). Acoustic Side Channel Attack on Keyboa
 
 DEFCONconference. (n.d.). YouTube. https://www.youtube.com/watch?v=hD8xBAEsIV8 
 
+Kneusel, R. T. (2021). Practical deep learning: A python-based introduction. No Starch Press. 
+
 
