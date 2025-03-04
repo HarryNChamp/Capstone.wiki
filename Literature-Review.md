@@ -25,6 +25,8 @@ While Zhuang et al. (2005) laid the groundwork for Acoustic Side Channel Attacks
 
 Zhuang, L., Zhou, F., & Tygar, J. D. (2005). Keyboard Acoustic Emanations Revisited. Proceedings of the 12th ACM Conference on Computer and Communications Security.
 
-Taheritajar, A., & Rahaeimehr, R. (2024). Acoustic Side Channel Attack on Keyboards Based on Typing Patterns. [Journal Name].
+Taheritajar, A., & Rahaeimehr, R. (2024). Acoustic Side Channel Attack on Keyboards Based on Typing Patterns. 
+
+DEFCONconference. (n.d.). YouTube. https://www.youtube.com/watch?v=hD8xBAEsIV8 
 
 
