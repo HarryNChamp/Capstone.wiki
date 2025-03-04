@@ -20,7 +20,9 @@ The evolution from Zhuang et al. (2005) to Taheritajar & Rahaeimehr (2024) refle
 
 Sound based attacks have also been explored in the Brad Smith's 2010 DEF CON 18 talk. In this talk, Smith showcases how audio signals can be manipulated to induce different psychological effects on a recipient. This aligns with the subject of ASCAs by demonstrating how sound can be exploited in unexpected ways in order to impact security.
 ## Conclusion:
-While Zhuang et al. (2005) laid the groundwork for Acoustic Side Channel Attacks and Taheritajar & Rahaeimehr (2024) advanced real-world applicability, critical gaps persist. These include unaccounted for user behavior, and mitigation strategies. Future research must address these challenges, mirroring calls in other fields (like digital forensics) for updated tools and standards to attempt to counter changing threats.
+While Zhuang et al. (2005) laid the groundwork for Acoustic Side Channel Attacks and Taheritajar & Rahaeimehr (2024) advanced real-world applicability, critical gaps persist. These include unaccounted for user behavior, and mitigation strategies. Future research must address these challenges, mirroring calls in other fields (like digital forensics) for updated tools and standards to attempt to counter changing threats. 
+
+Looking beyond keystrokes, Smith’s work suggests that maliciously crafted audio could also be used as an attack vector, influencing perception or behavior in ways that compromise security. This raises the question of whether future ASCA research should also consider not just passive eavesdropping, but active audio-based manipulation as a potential cybersecurity threat.
 
 ## References
 
