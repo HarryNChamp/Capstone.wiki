@@ -6,7 +6,7 @@ The work of Zhuan, Zhou, & Tygar (2005) was a piece that pioneered the study of 
 
 This study did have limitations though, as it only focused on certain keyboard models and ways of typing, which caused the research to face some scrutiny on the broader applications of the work. In addition to that, the research did not take into account different outside factors like background noise or any changes in typing behavior.
 
-The pioneering research by Asonov and Agrawal demonstrated that the unique acoustic signatures of individual keys could be captured with relatively inexpensive equipment—a basic microphone—and analyzed to infer keystrokes. Their methodology involved:
+In addition to this, research by Asonov and Agrawal demonstrated that the unique acoustic signatures of individual keys could be captured with relatively inexpensive equipment—a basic microphone—and analyzed to infer keystrokes. Their methodology involved:
 
 - **Signal Processing Techniques:**  
   They isolated keypress sounds from background noise and overlapping signals.
