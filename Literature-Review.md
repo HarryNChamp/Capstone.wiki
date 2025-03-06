@@ -6,6 +6,23 @@ The work of Zhuan, Zhou, & Tygar (2005) was a piece that pioneered the study of 
 
 This study did have limitations though, as it only focused on certain keyboard models and ways of typing, which caused the research to face some scrutiny on the broader applications of the work. In addition to that, the research did not take into account different outside factors like background noise or any changes in typing behavior.
 
+The pioneering research by Asonov and Agrawal demonstrated that the unique acoustic signatures of individual keys could be captured with relatively inexpensive equipment—a basic microphone—and analyzed to infer keystrokes. Their methodology involved:
+
+- **Signal Processing Techniques:**  
+  They isolated keypress sounds from background noise and overlapping signals.
+  
+- **Machine Learning:**  
+  Early algorithms were employed to correlate the captured acoustic patterns with specific keys, proving that even subtle variations in sound could be used to reconstruct typed information.
+
+This foundational work was crucial in showing that physical security is not just about electromagnetic or software-based vulnerabilities; even the sound of a keystroke can leak confidential information. However, like later studies, it faced limitations such as:
+
+- **Hardware Specificity:**  
+  The experiments were often confined to specific keyboard models and controlled environments.
+  
+- **Environmental Constraints:**  
+  The work did not fully account for real-world challenges like diverse background noise or varied typing behaviors, issues that subsequent research would aim to overcome.
+
+
 ## Modern Day Typing Pattern Analysis
 Taheritajar & Rahaeimehr (2024) expanded Acoustic Side Channel attack research by using today's tools and modern day machine learning to further expand on the subject and hopefully break new ground. Their work included background noise as well as as different typing rhythms and even inter-key latency. This addresses the earlier study's hardware limitations. However, there are still some some gripes you could make with the research as as it did not anticipate someone intentionally changing their typing pattern. 
 
