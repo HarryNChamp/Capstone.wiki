@@ -34,4 +34,6 @@ DEFCONconference. (n.d.). YouTube. https://www.youtube.com/watch?v=hD8xBAEsIV8
 
 Kneusel, R. T. (2021). Practical deep learning: A python-based introduction. No Starch Press. 
 
+Asonov, D., & Agrawal, R. (2004). Acoustic Keyboard Emanations. https://web.eecs.umich.edu/~genkin/teaching/fall2019/EECS598-12_files/kbdacoustic.pdf 
+
 
