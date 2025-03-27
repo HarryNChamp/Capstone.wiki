@@ -1,6 +1,8 @@
 # Introduction
 Acoustic Side Channel Attacks are attacks that exploit sounds emitted from devices in order to potential eavesdrop on sensitive information, such as keystrokes, posing major security risks. This review will focus on the two major sources that fuel this research: Zhuang, Zhou, & Tygar (2005) and Taheritajar & Rahaeimehr (2024), contextualizing their contributions and their limitations within the broader ASCA landscape.
 
+Research on acoustic side channel attacks has been 
+
 ## Keyboard Acoustic Emanations
 The work of Zhuan, Zhou, & Tygar (2005) was a piece that pioneered the study of keyboard sounds and what it could mean to physical security vulnerabilities. In their research, they proved that the clacks of a keyboard could be captured and analyzed in an effort to piece together what the subject had typed. They did this by recording keystrokes with basic microphones and running that sound through various signal processing techniques in order to isolate the keystrokes. They also used machine learning algorithms, which was decently accurate in knowing what key was pressed.
 
