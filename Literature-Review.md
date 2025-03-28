@@ -1,3 +1,6 @@
+
+
+
 # Introduction
 Acoustic Side Channel Attacks are attacks that exploit sounds emitted from devices in order to potential eavesdrop on sensitive information, such as keystrokes, posing major security risks. This review will focus on the two major sources that fuel this research: Zhuang, Zhou, & Tygar (2005) and Taheritajar & Rahaeimehr (2024), contextualizing their contributions and their limitations within the broader ASCA landscape.
 
@@ -24,6 +27,9 @@ This foundational work was crucial in showing that physical security is not just
 - **Environmental Constraints:**  
   The work did not fully account for real-world challenges like diverse background noise or varied typing behaviors, issues that subsequent research would aim to overcome.
 
+## Improving Acoustic Side-Channel Attacks on Keyboards Using Transformers and Large Language Models
+
+One of the best and most useful sources we have found is "Improving Acoustic Side-Channel Attacks on Keyboards Using Transformers and Large Language Models" by Jin Hyun Park, Seyyed Ali Ayati, and Yichen Cai. Their work goes over their methods of utilizing AI when it comes to creating the means to execute an effective ASCA. This paper mainly builds upon prior knowledge, and applies current technology to past methodology. Having said that, there are many useful tidbits here that will help us immensely in our own research such as training the AI to notice and correct typos.
 
 ## Modern Day Typing Pattern Analysis
 Taheritajar & Rahaeimehr (2024) expanded Acoustic Side Channel attack research by using today's tools and modern day machine learning to further expand on the subject and hopefully break new ground. Their work included background noise as well as as different typing rhythms and even inter-key latency. This addresses the earlier study's hardware limitations. However, there are still some some gripes you could make with the research as as it did not anticipate someone intentionally changing their typing pattern. 
@@ -55,4 +61,5 @@ Kneusel, R. T. (2021). Practical deep learning: A python-based introduction. No 
 
 Asonov, D., & Agrawal, R. (2004). Acoustic Keyboard Emanations. https://web.eecs.umich.edu/~genkin/teaching/fall2019/EECS598-12_files/kbdacoustic.pdf 
 
+Park, J. H., Ayati, S. A., & Cai, Y. (2025, February 18). Improving acoustic side-channel attacks on keyboards using Transformers and large language models. arXiv.org. https://arxiv.org/abs/2502.09782 
 
