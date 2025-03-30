@@ -1,4 +1,3 @@
-# Methods and Experiments for Acoustic Side Channel Attack Research
 
 Things made use of in preparation:
 * Professors
@@ -29,6 +28,9 @@ Step 3:
     * Peak Analysis
     * Shorten Clips
     * Tag Keystrokes
+	    * Collect 50 samples of each key
+	    * Collect 15 samples of different two character combinations
+		    * "th," "he," "in," "er," "an," "re," "nd," "on," "at," "en," "of," "ed," "to," "it," and "st."
 
 Basic Roadmap:
 
