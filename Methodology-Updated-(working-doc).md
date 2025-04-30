@@ -5,5 +5,7 @@ The subject of this research is any non quiet keyboard that emits audible sound.
 * The victim's device would be recorded externally using a phone or other audio recorder. In this case there are three devices, the victim ( target laptop or desktop ), the recording device ( phone or field recorder ), and the analysis device running the model. In cases where the target device is unable to be infected directly ( in the case of hardened security or an airgap ), or for the sake of preventing later detection of the collection, this application is useful.
 * The recording device and analysis device are combined, and the recording device ( such as a phone ) could run the ML model locally.
 
+We plan to use PyTorch to train an image classification model based on spectrograms of individual keystrokes. The exact type of model to be used is currently undetermined, as we are still in the data collection phase. However, our proof of concept will likely utilize a simple CNN before progressing to a more advanced combination of CoAtNet with an Image Transformer, as outlined in Park, Ayati, and Cai’s “Improving Acoustic Side-Channel Attacks on Keyboards Using Transformers and Large Language Models.
+
  
 
